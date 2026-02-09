@@ -79,15 +79,11 @@ Detailed results, visualizations, and model comparisons can be found in the Jupy
 - **NumPy**: Numerical computing
 - **Matplotlib/Seaborn**: Data visualization
 
-## Contributors
-- Group 16
-
 ## License
 This project is created for educational purposes.
 
 ## Acknowledgments
 - Forest Covertype dataset from UCI Machine Learning Repository
-- CI7520 Course Materials
 
 ## Future Work
 - Implement deep learning models
